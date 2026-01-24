@@ -8,7 +8,7 @@ import {
   TwitterIcon,
   InstagramIcon,
   YouTubeIcon,
-} from '@/src/assets/SVGIcons/SVGIcons'
+} from '@/assets/SVGIcons/SVGIcons'
 
 interface LinkItem {
   label: string
