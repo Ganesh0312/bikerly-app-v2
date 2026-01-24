@@ -1,7 +1,7 @@
 'use client'
+import React, { useState } from 'react'
 import { RidoLogoV2 } from '@/assets/SVGIcons/SVGIcons'
 import Link from 'next/link'
-import React, { useState } from 'react'
 
 function SignInPage() {
 
